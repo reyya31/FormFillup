@@ -1,0 +1,765 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-11-19T11:02:05.825869" rpa="false" schemaversion="5">
+<suite id="s1" name="Form Test" source="C:\Users\Riya Shrestha\Desktop\FormFillup\tests\form_test.robot">
+<kw name="Open Google Form" owner="form_page" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:07.214854" level="INFO">Opening browser 'chrome' to base url 'https://forms.gle/3k7J68rHfPtEoLoK8'.</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:02:07.214482" elapsed="43.011193"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-19T11:02:50.226122" elapsed="0.028854"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:07.213213" elapsed="43.042274"/>
+</kw>
+<test id="s1-t1" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:50.263315" level="INFO">Typing text 'Sagar Sharma' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:50.262304" elapsed="0.214648"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:50.478127" level="INFO">Typing text 'sagar.sharma@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:50.477376" elapsed="0.166832"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:50.644972" level="INFO">Typing text 'Putalisadak, Kathmandu' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:50.644483" elapsed="0.157454"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:50.802949" level="INFO">Typing text '+977-9841234567' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:50.802247" elapsed="0.098733"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:02:51.402164" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:02:50.901251" elapsed="0.501084"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:02:50.261344" elapsed="1.141173"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:51.403674" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:51.403328" elapsed="0.910079"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:02:53.316676" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:02:52.313951" elapsed="1.003250"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:51.402787" elapsed="1.914693"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:53.318941" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:02:53.318220" elapsed="1.358333"/>
+</kw>
+<arg>Name=Sagar Sharma</arg>
+<arg>Email=sagar.sharma@example.com</arg>
+<arg>Address=Putalisadak, Kathmandu</arg>
+<arg>Phone=+977-9841234567</arg>
+<status status="PASS" start="2025-11-19T11:02:50.260083" elapsed="4.416831"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:50.255777" elapsed="4.421605"/>
+</test>
+<test id="s1-t2" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:54.686006" level="INFO">Typing text 'Anisha Karki' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:54.685245" elapsed="0.540827"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:55.227393" level="INFO">Typing text 'anisha.karki@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:55.226585" elapsed="0.219774"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:55.447436" level="INFO">Typing text 'Basundhara, Kathmandu' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:55.446764" elapsed="0.171640"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:55.619340" level="INFO">Typing text '+977-9860154321' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:55.618771" elapsed="0.129542"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:02:56.249595" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:02:55.748731" elapsed="0.501047"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:02:54.683682" elapsed="1.566265"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:56.251291" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:56.250811" elapsed="0.643191"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:02:57.897187" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:02:56.895267" elapsed="1.002174"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:56.250213" elapsed="1.647525"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:57.898836" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:02:57.898286" elapsed="1.361334"/>
+</kw>
+<arg>Name=Anisha Karki</arg>
+<arg>Email=anisha.karki@example.com</arg>
+<arg>Address=Basundhara, Kathmandu</arg>
+<arg>Phone=+977-9860154321</arg>
+<status status="PASS" start="2025-11-19T11:02:54.682072" elapsed="4.577758"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:54.678320" elapsed="4.581778"/>
+</test>
+<test id="s1-t3" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:59.268403" level="INFO">Typing text 'Ramesh Thapa' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:59.267608" elapsed="0.120269"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:59.390042" level="INFO">Typing text 'ramesh.thapa@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:59.388915" elapsed="0.168349"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:59.558192" level="INFO">Typing text 'Lakeside, Pokhara' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:59.557653" elapsed="0.135342"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:02:59.693970" level="INFO">Typing text '+977-9801122334' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:02:59.693373" elapsed="0.222402"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:00.418681" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:02:59.917201" elapsed="0.501638"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:02:59.266033" elapsed="1.152963"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:00.420148" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:00.419801" elapsed="0.638619"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:02.061190" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:01.058711" elapsed="1.002650"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:00.419256" elapsed="1.642295"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:02.062022" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:02.061758" elapsed="1.230627"/>
+</kw>
+<arg>Name=Ramesh Thapa</arg>
+<arg>Email=ramesh.thapa@example.com</arg>
+<arg>Address=Lakeside, Pokhara</arg>
+<arg>Phone=+977-9801122334</arg>
+<status status="PASS" start="2025-11-19T11:02:59.265049" elapsed="4.028217"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:59.261044" elapsed="4.033022"/>
+</test>
+<test id="s1-t4" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:03.307663" level="INFO">Typing text 'Pooja Adhikari' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:03.306544" elapsed="0.241654"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:03.549628" level="INFO">Typing text 'pooja.adhikari@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:03.548726" elapsed="0.218276"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:03.767784" level="INFO">Typing text 'Dharan-15, Sunsari' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:03.767270" elapsed="0.140282"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:03.908725" level="INFO">Typing text '+977-9812345678' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:03.907975" elapsed="0.103215"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:04.512773" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:04.011451" elapsed="0.501614"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:03.299669" elapsed="1.213704"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:04.514780" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:04.514357" elapsed="1.021783"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:06.537911" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:05.536765" elapsed="1.001312"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:04.513787" elapsed="2.024448"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:06.538729" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:06.538433" elapsed="1.151226"/>
+</kw>
+<arg>Name=Pooja Adhikari</arg>
+<arg>Email=pooja.adhikari@example.com</arg>
+<arg>Address=Dharan-15, Sunsari</arg>
+<arg>Phone=+977-9812345678</arg>
+<status status="PASS" start="2025-11-19T11:03:03.298474" elapsed="4.391407"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:03.295117" elapsed="4.395048"/>
+</test>
+<test id="s1-t5" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:07.696229" level="INFO">Typing text 'Prakash Gurung' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:07.695839" elapsed="0.185683"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:07.882603" level="INFO">Typing text 'prakash.gurung@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:07.881872" elapsed="0.186078"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:08.070277" level="INFO">Typing text 'Bagar, Pokhara' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:08.068456" elapsed="0.153954"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:08.223188" level="INFO">Typing text '+977-9823456789' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:08.222691" elapsed="0.117003"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:08.841023" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:08.340102" elapsed="0.501742"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:07.695100" elapsed="1.147261"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:08.843663" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:08.843282" elapsed="0.908214"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:10.752613" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:09.751946" elapsed="1.000831"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:08.842688" elapsed="1.910248"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:10.753422" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:10.753129" elapsed="1.143178"/>
+</kw>
+<arg>Name=Prakash Gurung</arg>
+<arg>Email=prakash.gurung@example.com</arg>
+<arg>Address=Bagar, Pokhara</arg>
+<arg>Phone=+977-9823456789</arg>
+<status status="PASS" start="2025-11-19T11:03:07.694139" elapsed="4.202429"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:07.690918" elapsed="4.205895"/>
+</test>
+<test id="s1-t6" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:11.903566" level="INFO">Typing text 'Nirmala Khadka' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:11.902775" elapsed="0.160423"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:12.064440" level="INFO">Typing text 'nirmala.khadka@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:12.063599" elapsed="0.132288"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:12.197019" level="INFO">Typing text 'Hetauda-4, Makwanpur' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:12.196340" elapsed="0.141833"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:12.338988" level="INFO">Typing text '+977-9856032145' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:12.338482" elapsed="0.143679"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:12.984314" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:12.482654" elapsed="0.502050"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:11.901474" elapsed="1.083564"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:12.988057" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:12.987529" elapsed="1.042064"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:15.030653" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:14.029890" elapsed="1.000946"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:12.985565" elapsed="2.045484"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:15.031642" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:15.031269" elapsed="1.208230"/>
+</kw>
+<arg>Name=Nirmala Khadka</arg>
+<arg>Email=nirmala.khadka@example.com</arg>
+<arg>Address=Hetauda-4, Makwanpur</arg>
+<arg>Phone=+977-9856032145</arg>
+<status status="PASS" start="2025-11-19T11:03:11.900501" elapsed="4.339290"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:11.897602" elapsed="4.342534"/>
+</test>
+<test id="s1-t7" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:16.244312" level="INFO">Typing text 'Sujan Bhandari' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:16.243962" elapsed="0.110103"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:16.354867" level="INFO">Typing text 'sujan.bhandari@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:16.354374" elapsed="0.122303"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:16.477468" level="INFO">Typing text 'Itahari-2, Sunsari' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:16.476965" elapsed="0.129066"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:16.606796" level="INFO">Typing text '+977-9807654321' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:16.606307" elapsed="0.161255"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:17.269199" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:16.767961" elapsed="0.501489"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:16.243400" elapsed="1.026304"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:17.271056" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:17.270704" elapsed="0.973266"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:19.245317" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:18.244434" elapsed="1.001052"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:17.270078" elapsed="1.975570"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:19.246150" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:19.245847" elapsed="1.161300"/>
+</kw>
+<arg>Name=Sujan Bhandari</arg>
+<arg>Email=sujan.bhandari@example.com</arg>
+<arg>Address=Itahari-2, Sunsari</arg>
+<arg>Phone=+977-9807654321</arg>
+<status status="PASS" start="2025-11-19T11:03:16.242818" elapsed="4.164512"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:16.240688" elapsed="4.166853"/>
+</test>
+<test id="s1-t8" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:20.412236" level="INFO">Typing text 'Bimala Rai' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:20.411640" elapsed="0.095496"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:20.508882" level="INFO">Typing text 'bimala.rai@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:20.507569" elapsed="0.119450"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:20.628829" level="INFO">Typing text 'Damak-10, Jhapa' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:20.627643" elapsed="0.105413"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:20.733801" level="INFO">Typing text '+977-9861789456' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:20.733316" elapsed="0.158545"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:21.393626" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:20.892121" elapsed="0.501783"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:20.410425" elapsed="0.983757"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:21.396057" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:21.395459" elapsed="0.557249"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:22.955321" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:21.953519" elapsed="1.002074"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:21.394652" elapsed="1.561222"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:22.956602" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:22.956207" elapsed="1.164658"/>
+</kw>
+<arg>Name=Bimala Rai</arg>
+<arg>Email=bimala.rai@example.com</arg>
+<arg>Address=Damak-10, Jhapa</arg>
+<arg>Phone=+977-9861789456</arg>
+<status status="PASS" start="2025-11-19T11:03:20.409551" elapsed="3.711510"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:20.407882" elapsed="3.713404"/>
+</test>
+<test id="s1-t9" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:24.127479" level="INFO">Typing text 'Kiran KC' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:24.126469" elapsed="0.104809"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:24.232163" level="INFO">Typing text 'kiran.kc@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:24.231641" elapsed="0.154549"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:24.387352" level="INFO">Typing text 'Banepa-5, Kavre' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:24.386628" elapsed="0.198216"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:24.586226" level="INFO">Typing text '+977-9845678901' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:24.585316" elapsed="0.147671"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:25.235608" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:24.733485" elapsed="0.502363"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:24.124580" elapsed="1.111460"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:25.237142" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:25.236817" elapsed="0.580703"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:26.818518" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:25.817794" elapsed="1.001109"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:25.236315" elapsed="1.582761"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:26.819599" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:26.819269" elapsed="1.141091"/>
+</kw>
+<arg>Name=Kiran KC</arg>
+<arg>Email=kiran.kc@example.com</arg>
+<arg>Address=Banepa-5, Kavre</arg>
+<arg>Phone=+977-9845678901</arg>
+<status status="PASS" start="2025-11-19T11:03:24.123096" elapsed="3.837549"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:24.121622" elapsed="3.839388"/>
+</test>
+<test id="s1-t10" name="Fill Google Form With Data" line="10">
+<kw name="Fill Google Form Template">
+<kw name="Fill Form Fields" owner="form_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:27.966556" level="INFO">Typing text 'Muna Magar' into text field 'xpath=//div[@role='heading' and .//span[text()='Name']]/following::input[1]'.</msg>
+<arg>${NAME_FIELD}</arg>
+<arg>${Name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:27.966181" elapsed="0.098436"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:28.065345" level="INFO">Typing text 'muna.magar@example.com' into text field 'xpath=//div[@role='heading' and .//span[text()='Email']]/following::input[1]'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${Email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:28.064870" elapsed="0.105749"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:28.172068" level="INFO">Typing text 'Ghorahi-3, Dang' into text field 'xpath=//div[@role='heading' and .//span[text()='Address']]/following::textarea[1]'.</msg>
+<arg>${ADDRESS_FIELD}</arg>
+<arg>${Address}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:28.171182" elapsed="0.094026"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:28.265943" level="INFO">Typing text '+977-9819876543' into text field 'xpath=//div[@role='heading' and .//span[text()='Phone number']]/following::input[1]'.</msg>
+<arg>${PHONE_FIELD}</arg>
+<arg>${Phone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:28.265470" elapsed="0.136455"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:28.903337" level="INFO">Slept 500 milliseconds.</msg>
+<arg>0.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:28.402173" elapsed="0.501517"/>
+</kw>
+<arg>${Name}</arg>
+<arg>${Email}</arg>
+<arg>${Address}</arg>
+<arg>${Phone}</arg>
+<status status="PASS" start="2025-11-19T11:03:27.965567" elapsed="0.938383"/>
+</kw>
+<kw name="Submit Google Form" owner="form_page">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:28.905875" level="INFO">Clicking element 'xpath=//div[@role='button' and @aria-label='Submit']'.</msg>
+<arg>${SUBMIT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-19T11:03:28.905038" elapsed="0.579774"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-19T11:03:30.485987" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-19T11:03:29.485130" elapsed="1.001027"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:28.904330" elapsed="1.581984"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-11-19T11:03:30.486810" level="INFO">Opening url 'https://forms.gle/3k7J68rHfPtEoLoK8'</msg>
+<arg>https://forms.gle/3k7J68rHfPtEoLoK8</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-11-19T11:03:30.486507" elapsed="1.509141"/>
+</kw>
+<arg>Name=Muna Magar</arg>
+<arg>Email=muna.magar@example.com</arg>
+<arg>Address=Ghorahi-3, Dang</arg>
+<arg>Phone=+977-9819876543</arg>
+<status status="PASS" start="2025-11-19T11:03:27.964799" elapsed="4.031051"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:03:27.961572" elapsed="4.034518"/>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-19T11:03:31.996762" elapsed="2.180772"/>
+</kw>
+<status status="PASS" start="2025-11-19T11:02:05.862437" elapsed="88.315248"/>
+</suite>
+<statistics>
+<total>
+<stat pass="10" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Form Test" id="s1" pass="10" fail="0" skip="0">Form Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-19T11:02:54.678460" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:02:59.261152" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:03.295212" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:07.691007" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:11.897683" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:16.240758" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:20.407932" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:24.121669" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+<msg time="2025-11-19T11:03:27.961657" level="WARN">Multiple tests with name 'Fill Google Form With Data' executed in suite 'Form Test'.</msg>
+</errors>
+</robot>

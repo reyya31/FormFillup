@@ -1,0 +1,17 @@
+--suite Form Test
+--variable DYNAMICTESTS:Form Test.Fill Google Form With Data|Form Test.Fill Google Form With Data
+--variable CALLER_ID:95b8f10f708848d9aef2683a7c3ef4eb
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:2
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:4
+--variable PABOTQUEUEINDEX:3
+--variable PABOTLASTLEVEL:Form Test.PABOT_noend
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--outputdir .\pabot_results\3
+--consolecolors off
+--consolemarkers off
+form_test.robot
